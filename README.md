@@ -1,2 +1,2 @@
 # Notebooks
-All the jupyternotebooks
+All the jupyter notebooks
